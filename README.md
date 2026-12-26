@@ -32,7 +32,7 @@ Sales accepted four opportunities from display and eight from the newsletter. **
 - **Follow the request.** I configured HubSpot CRM, the Salesforce sync, lead routing, and marketing automation. I build email series and check deliverability. A sync can create a contact without anyone asking for a call.
 - **Check the count.** I configured attribution, tagging, consent management, and server-to-server measurement. If a report shows two requests and sales sees one, I check the event IDs before changing bids.
 
-At NP Digital, I [reorganized how our largest paid media division reviewed work](https://github.com/silvermanjared-web/growth-architecture-os/blob/main/01-case-studies/np-digital-paid-media-reset.md). I work with engineering, creative, analytics, and sales on product requirements and project delivery. I use AI for research, creative development, analysis, and quality checks.
+At NP Digital, I [reorganized how our largest paid media division reviewed work](https://github.com/silvermanjared-web/growth-architecture-os/blob/main/01-case-studies/np-digital-paid-media-reset.md). I work with engineering, creative, analytics, and sales on product requirements and project delivery. I use AI to scale campaign checks and reporting. The team reviews the evidence before we change a buy.
 
 [Explore my work across channels and teams](https://github.com/silvermanjared-web/growth-architecture-os/blob/main/docs/growth-capabilities.md)
 
