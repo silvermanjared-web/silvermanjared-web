@@ -50,20 +50,24 @@ def main() -> int:
     else:
         readme = readme_path.read_text(errors="ignore")
         required_readme_markers = [
-            "Growth systems leader with deep performance-media operating expertise",
-            "$15M+ in media",
-            "180+ institution",
-            "Semantically Governed Claims",
+            "I stabilize and scale growth systems.",
+            "$100M+ programs",
+            "teams of 30+",
+            "B2B demand generation",
+            "HubSpot and Salesforce",
+            "server-side",
             "00-positioning/claims",
-            "Multi-Brand Education Growth System",
-            "~17% to ~28% lead-to-enrollment",
+            "growth-architecture-os/blob/main/scenarios/publisher-renewal.md",
+            "approximately 500%",
+            "86% year over year",
         ]
         for marker in required_readme_markers:
             if marker not in readme:
                 failures.append(f"README missing required positioning marker: {marker}")
         stale_readme_markers = [
             "Growth systems and performance media leader",
-            "Led performance media and CRO work across a **180+ institution education portfolio**",
+            "180+ institution",
+            "$15M+ in media",
         ]
         for marker in stale_readme_markers:
             if marker in readme:
