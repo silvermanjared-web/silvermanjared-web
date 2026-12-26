@@ -10,12 +10,14 @@ I’m Jared Silverman. I’ve spent 15+ years leading performance marketing and 
 
 That question connects most of my recent B2B demand generation work.
 
-- **Before the buy**, I size the audience, forecast response and cost, research publishers, and negotiate rates, placement, reporting, and renewal terms.
-- **At launch**, I plan and buy search, social, and display media. I develop banner, audio, and video creative and connect the offer to landing pages, blog posts, newsletters, and podcasts.
-- **After the click**, I test conversion paths, build segmented email series, and check deliverability. I connect HubSpot and Salesforce so sales can see the source, the request, and who owns the follow-up.
-- **At review**, I check consent management, tagging, and attribution. I map browser and server-side events, then compare acquisition cost with the opportunities sales accepts.
+- **Before the buy**, I research buyers by role and geography, size audiences, forecast demand, and negotiate partner terms. My omnichannel work spans paid search, paid social, display, print, outdoor, linear and streaming TV, and audio.
+- **At launch**, I write brand and editorial guidelines and develop banner, audio, and video ads. I connect web and landing page tests with SEO, answer engine optimization, organic social, blogs, newsletters, and podcasts.
+- **After the click**, I build email series and check deliverability. I configured HubSpot CRM, Salesforce sync, lead routing, and marketing automation so sales can see the source and the request.
+- **At review**, I check the attribution, tagging, consent management, and server-to-server measurement I configured. I compare acquisition costs with the opportunities sales accepts.
 
-[Follow a worked example with two competing media buys](https://github.com/silvermanjared-web/growth-architecture-os/blob/main/scenarios/publisher-renewal.md)
+I use product and project management to take a business need through release. I use AI to support research, creative development, and analytics. The test is whether the team can make a better decision.
+
+[Explore the full scope of my work](https://github.com/silvermanjared-web/growth-architecture-os/blob/main/docs/growth-capabilities.md) · [Follow a worked example with two competing media buys](https://github.com/silvermanjared-web/growth-architecture-os/blob/main/scenarios/publisher-renewal.md)
 
 ## What changed
 
